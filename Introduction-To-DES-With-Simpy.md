@@ -32,3 +32,5 @@ Lastly, we have the system itself, represented as the function triage.
 <img width="441" alt="intro_to_des_with_simpy_run" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/9d44b05a-f231-4f08-be5d-0ace6440e662">
 
 Here we can see all the components described in the second list. We tell Simpy that the model is our System class. We specify that the process we are simulating is the marine_generator. Remember, the marine_generator creates a Marine and then pushes them through the triage system. Lastly, we tell it to run until the set amount of runs specified by our beginning variables has completed.
+
+Important note here, your starting process (`model.env.process(model.marine_generator())`) is a generator. If you wanted to make your Simpy simulation more complicated, you can have your generator make your entity, and start them in the system, like triage. But then within the triage function, you could call another Simpy process... Which could call another... Simpy has the ability to model both abstracted and detailed systems due to this ability to continuously break things apart.
