@@ -26,30 +26,30 @@ The imports section at the beginning of the code serves to add any additional pa
 This simply defines in the program where to create output folders to store any generated outputs of the program.
 
 ## Variables And Parameters
-This section includes any variables or parameters needed throughout the system (also referred to as globally). This includes the specification for the duration of the simulation to prevent the inability for controlling for triage situations that require a definite end. This allows for seeing what could occur with unlimited time to triage, or, potentially, only x minutes. 
+This section includes any variables or parameters needed throughout the system (also referred to as globally). This includes the specification for the duration of the simulation. This allows for seeing what could occur with unlimited time to triage, or, potentially, only a set period of time. Number of triage personnel dedicated to each triage color can be specified, as well as maximum occupancy of triage color locations. The mean and standard deviation used later to calculate care time for each triage color can also be modified.
 
 ## Marine Instance
 This defines our simulation's Marine instance. Each generated Marine contains a unique ID and a randomly generated triage color code (Red, Yellow, Green, or Black).
 
 ## Data Tracking
-This section contains the mechanisms for tracking data as the simulation progresses.
+This section contains the mechanisms for tracking data as the simulation progresses through Pandas DataFrames.
 
 ## Data Calculations
 This section performs calculations on the tracked data to provide averages and totals.
 
 ## Graphing
-This section controls the design and generation of graphs based on the tracked and calculated data.
+This section controls the design and generation of graphs based on the tracked and calculated data through Matplotlib.
 
 ## Triage System
-This is the most important part of the program. Here, Marines are triaged depending on their randomly assigned triage priority color. Resources are defined by triage location space and triage care personnel. For each color, the Marine undergoes three key processes. 
+Marines are triaged depending on their randomly assigned triage priority color. Resources are defined by triage location space and triage care personnel. For each color, the Marine undergoes three key processes. 
 
-First, the Marine waits to be moved to the appropriate triage location (Main Battle Dressing Station for Red, Holding Area for Yellow, Auxiliary Treatment Area for Green, or Other Location for Black). The Marine will wait until there is a space in their color designated location. 
+First, the Marine waits to be moved to the appropriate triage location (Main Battle Dressing Station for Red, Holding Area for Yellow, Auxiliary Treatment Area for Green, or Other Location for Black). The Marine will wait until there is a space available in their color designated location dictated by the preset variable for maximum occupancy in their triage color location. 
 
-Once at the appropriate location, the Marine then waits to be seen by the appropriate triage personnel (Red Designated Doctor, Yellow Designated Doctor, Green Designated Corpsman, or Black Designated Corpsman). The Marine will wait until there an appropriate personnel member to care for them. 
+Once at the appropriate location, the Marine then waits to be seen by the appropriate triage personnel (Red Designated Doctor, Yellow Designated Doctor, Green Designated Corpsman, or Black Designated Corpsman). The Marine will wait until there an appropriate personnel member to care for them. This is also dictated by the preset variable of total available triage color dedicated personnel.
 
-Once the Marine is assigned the right care personnel, the Marine will undergo care time. Care time is calculated based of a [lognormal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution) based on the providers mean and standard deviation for care time.
+Once the Marine is assigned the right care personnel, the Marine will undergo care time. Care time is calculated based of a [lognormal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution) based on the providers mean and standard deviation for care time in order to provide realistic data associated with severity of sustained injuries.
 
-This mixture of relying on defined constrained resources impacted by others in the system as well as the application of  randomized care times based on realistic expectations provides realistic fidelity to the model.
+This mixture of relying on defined constrained resources impacted by others' use in the system as well as the application of  randomized care times based on realistic expectations provides more precise fidelity to the model.
 
 ## Data Output
 Lastly, data is outputted. Data is outputted to an "outputs" folder, which contains CSV files of all collected and calculated data, as well as relevant graphs.
