@@ -53,3 +53,25 @@ This mixture of relying on defined constrained resources impacted by others' use
 
 ## Data Output
 Lastly, data is outputted. Data is outputted to an "outputs" folder, which contains CSV files of all collected and calculated data, as well as relevant graphs.
+
+Examples of some of the data outputs are below.
+
+**Total Triage Color Counts CSV**
+
+<img width="120" alt="example_output_color_counts" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/3b628b34-581d-4ab4-a951-e219bcd67c14">
+
+**Average Times By Color CSV**
+
+<img width="395" alt="example_output_color_averages" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/3881e910-8766-4baf-a25e-1cdf40c2f10b">
+
+**Triage Color Counts Graph**
+
+<img width="607" alt="example_output_color_counts_graph" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/fd89a632-b4c3-4b74-81ee-41175f19692a">
+
+**Experience By Triage Color Graph**
+
+<img width="622" alt="example_output_color_experience" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/ee4b8dd6-fb5c-46e6-a3c7-1a383b118c4f">
+
+**Experience Regardless of Triage Color Graph**
+
+<img width="621" alt="example_output_average_experience" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/373bac59-537b-4377-9c57-41344175911e">
