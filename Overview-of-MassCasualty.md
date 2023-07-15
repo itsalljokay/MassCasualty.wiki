@@ -63,7 +63,7 @@ Examples of the data outputs are below. Separate CSVs with the data grouped by t
 <img width="490" alt="triage_averages" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/ddeeaab1-554a-4582-bc63-5c35821b830c">
 
 ### Priority Counts CSV
-<img width="616" alt="counts" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/566ac959-ebab-4b45-ba8f-b3befa96bc5d">
+<img width="152" alt="prioritycount" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/71a811c5-26ea-4df3-8d8d-48189e7ce143">
 
 ### All Marine Data Graph
 <img width="619" alt="individuals" src="https://github.com/itsalljokay/MassCasualty/assets/97244213/d63482e3-87da-4c8a-9d29-5274bc1dcf3e">
